@@ -133,20 +133,20 @@ export const certifications = [
 export const contactLinks = [
   {
     label: "Email",
-    value: "shreya.puri@example.com",
-    href: "mailto:shreya.puri@example.com",
+    value: "shreyapuri634@gmail.com",
+    href: "mailto:shreyapuri634@gmail.com",
     icon: Sparkles,
   },
   {
     label: "LinkedIn",
-    value: "linkedin.com/in/shreya-puri",
-    href: "https://www.linkedin.com/in/shreya-puri",
+    value: "https://www.linkedin.com/in/shreya-puri-9656b920a/",
+    href: "https://www.linkedin.com/in/shreya-puri-9656b920a/",
     icon: Network,
   },
   {
     label: "GitHub",
-    value: "github.com/shreya-puri",
-    href: "https://github.com/shreya-puri",
+    value: "https://github.com/Shreyapuri",
+    href: "https://github.com/Shreyapuri",
     icon: ShieldCheck,
   },
 ];

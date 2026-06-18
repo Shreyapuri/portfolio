@@ -220,7 +220,7 @@ function About() {
       <SectionHeading
         eyebrow="About"
         title="Data products that move business metrics"
-        description="Shreya works at the intersection of manufacturing analytics, AWS data engineering, machine learning, computer vision, and GenAI."
+        description="I work at the intersection of manufacturing analytics, AWS data engineering, machine learning, computer vision, and GenAI."
       />
       <div className="grid gap-5 lg:grid-cols-[0.9fr_1.1fr]">
         <Card className="glass">
@@ -233,12 +233,12 @@ function About() {
           </CardHeader>
           <CardContent className="space-y-4 text-sm leading-7 text-muted-foreground">
             <p>
-              With 2+ years of experience, Shreya has delivered analytics solutions for manufacturing operations,
+              With 3+ years of experience, I have delivered analytics solutions for manufacturing operations,
               including KPI dashboards, genealogy systems, industrial data pipelines, computer vision inspection, and
               knowledge assistants.
             </p>
             <p>
-              Her current transition into AI Engineering builds on that foundation: using RAG, agentic workflows,
+              My current transition into AI Engineering builds on that foundation: using RAG, agentic workflows,
               machine learning, and secure automation to solve measurable business problems.
             </p>
           </CardContent>
@@ -499,7 +499,7 @@ function Contact() {
               </p>
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <Button asChild>
-                  <a href="mailto:shreya.puri@example.com">
+                  <a href="mailto:shreyapuri634@gmail.com">
                     <Mail />
                     Email Me
                   </a>
@@ -550,12 +550,12 @@ function Footer() {
       <p className="text-sm text-muted-foreground">(c) 2026 Shreya Puri. Built with Next.js, TypeScript, and Tailwind CSS.</p>
       <div className="flex items-center gap-2">
         <Button asChild size="icon" variant="ghost">
-          <a href="https://www.linkedin.com/in/shreya-puri" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/shreya-puri-9656b920a/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
             <Linkedin />
           </a>
         </Button>
         <Button asChild size="icon" variant="ghost">
-          <a href="https://github.com/shreya-puri" target="_blank" rel="noreferrer" aria-label="GitHub">
+          <a href="https://github.com/Shreyapuri" target="_blank" rel="noreferrer" aria-label="GitHub">
             <Github />
           </a>
         </Button>
